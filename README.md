@@ -97,6 +97,11 @@ Your settings, saves and the game's files built from your WAD live in your user 
 `~/Library/Application Support/Muscle March/` (macOS), `~/.local/share/Muscle March/`
 (Linux, Steam Deck) or `%APPDATA%\Muscle March\` (Windows). Delete it to start over.
 
+**From a command or a frontend:** start the launcher with `--play` (`musclemarch-launcher.exe --play` on Windows,
+`"/Applications/Muscle March.app/Contents/MacOS/musclemarch-launcher" --play` on macOS, the AppImage with `--play` on
+Linux) to go straight into the game without the launcher's window. Set the game up in the launcher once first. The
+command ends when you quit the game.
+
 **Portable mode:** to keep everything in one place instead (a USB stick, several installs side by
 side), put an empty file named `portable.txt` next to the launcher (on Linux next to the AppImage,
 on macOS next to `Muscle March.app`). Settings, saves and the game's files then go in a `user`
