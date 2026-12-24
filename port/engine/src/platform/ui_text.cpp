@@ -24,6 +24,7 @@ constexpr Label kEnglishLabels[] = {
     {"system.skip_notices", "Skip the strap notice"},
     {"system.options_menu", "Options menu (F10)"},
     {"audio.mute", "Mute"},
+    {"audio.mono", "Mono sound"},
     {"saves.backups", "Save backups kept"},
 };
 
@@ -44,6 +45,7 @@ constexpr Label kSpanishLabels[] = {
     {"system.skip_notices", "Saltar el aviso de la correa"},
     {"system.options_menu", "Menú de opciones (F10)"},
     {"audio.mute", "Silenciar"},
+    {"audio.mono", "Sonido mono"},
     {"saves.backups", "Copias de la partida"},
 };
 

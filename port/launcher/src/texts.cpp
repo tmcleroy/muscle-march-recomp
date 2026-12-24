@@ -348,6 +348,8 @@ constexpr Detail kDetails[] = {
     {"system.options_menu", "F10, or Start with Guide or Back on a gamepad, opens these settings over the game.",
      "F10, o Start con Guide o Back en un mando, abre estas opciones sobre el juego."},
     {"audio.mute", "Silences the game's sound.", "Quita el sonido del juego."},
+    {"audio.mono", "Left and right played together, the same in both ears: with one earbud in, nothing is missed.",
+     "Izquierda y derecha juntas, lo mismo en los dos oídos: con un solo auricular no se pierde nada."},
     {"saves.backups", "Copies of the save to keep. One is made at every start when the save changed, and at most once a minute after the game saves.",
      "Copias de la partida que se guardan. Se hace una al abrir el juego si la partida ha cambiado, y como mucho una por minuto después de que el juego guarde."},
 };
