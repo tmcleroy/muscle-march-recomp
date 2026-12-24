@@ -771,6 +771,7 @@ void test_options_menu() {
     CHECK(wp::options::live("video.scale"));
     CHECK(wp::options::live("video.fullscreen"));
     CHECK(wp::options::live("audio.mute"));
+    CHECK(wp::options::live("audio.mono"));
     CHECK(!wp::options::live("system.language"));
     CHECK(!wp::options::live("system.pal60"));
     CHECK(wp::options::step_value("audio.mute", "0", 1) == "1");

@@ -64,6 +64,10 @@ bool muted() {
     static const settings::LiveFlag value("audio.mute", "WP_MUTE");
     return value();
 }
+bool mono() {
+    static const settings::LiveFlag value("audio.mono", "WP_MONO");
+    return value();
+}
 std::FILE* g_dump = nullptr;
 uint32_t g_dump_frames = 0;
 
@@ -156,6 +160,11 @@ public:
                     sample.right += history_[tap].right * weights[tap];
                 }
                 mixed[i] = {sample.left * gain_, sample.right * gain_};
+            }
+        }
+        if (mono()) { // (their average: nothing clips, and a sound in the middle stays as loud)
+            for (uint32_t i = 0; i < available; i++) {
+                mixed[i].left = mixed[i].right = (mixed[i].left + mixed[i].right) * 0.5f;
             }
         }
         if (dump_) {

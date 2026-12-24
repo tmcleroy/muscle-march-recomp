@@ -15,7 +15,7 @@ namespace {
 
 constexpr const char* kLiveKeys[] = {
     "video.scale",         "video.fullscreen",    "video.copy_filter",   "input.gamepads", "input.auto_grip",
-    "input.wake_on_mouse", "input.hide_cursor",   "system.skip_notices", "system.options_menu", "audio.mute", "saves.backups", "system.interface_language",
+    "input.wake_on_mouse", "input.hide_cursor",   "system.skip_notices", "system.options_menu", "audio.mute", "audio.mono", "saves.backups", "system.interface_language",
 };
 
 struct Language {

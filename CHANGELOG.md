@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Mono sound** (Options): left and right played together, the same in both ears, so that with one earbud in nothing is
+  missed.
 - Portable mode: with an empty `portable.txt` next to the launcher (the AppImage, `Muscle March.app`),
   settings, saves and the game's files live in a `user` folder beside it and nothing is written to
   your user folder. (#6)
